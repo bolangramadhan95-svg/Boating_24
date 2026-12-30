@@ -1,5 +1,11 @@
 [
     {
+        "device_id": "2f1d6844b86d09b3",
+        "key": "2f1d6844b86d09b3",
+        "expirydate": "03-01-2030",
+        "Allowoffline": true
+    },
+    {
         "device_id": "2f66b1d47bc2c3f9",
         "key": "2f66b1d47bc2c3f9",
         "expirydate": "03-01-2030",
